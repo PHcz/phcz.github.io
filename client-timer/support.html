@@ -1,38 +1,53 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Client Timer – Support</title><link rel="stylesheet" href="style.css"></head>
+<title>Client Timer – Support</title>
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css"></head>
 <body>
-<nav><a href="index.html">Client Timer</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<header class="top"><div class="in">
+  <a class="brand" href="index.html"><img src="img/icon.png" alt="">Client Timer</a>
+  <nav><a href="guide.html">Guide</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="narrow">
 <h1>Support</h1>
 <p class="muted">Client Timer for macOS 13 or later</p>
 
 <h2>Contact</h2>
 <p>Email: <a href="mailto:clienttimer.app@gmail.com">clienttimer.app@gmail.com</a><br>
-Send bug reports and feature requests to the same address.</p>
+Send questions, bug reports and feature requests to this address.</p>
 
 <h2>How to use</h2>
+<p>The <a href="guide.html">user guide</a> explains each feature, with pictures. In short:</p>
 <ul>
   <li><b>Click</b> the menu bar item to open the menu.</li>
   <li><b>Option-click</b> or <b>right-click</b> the menu bar item to start or stop the timer.</li>
   <li>To archive a client, open <b>Customer</b> and hold the <b>Option</b> key.</li>
-  <li>When you stop the timer, the app asks what you worked on. The note is optional (500 characters at most). If you stopped by mistake, click <b>Resume timer</b> or press Esc. For 30 minutes after a stop, the menu also has <b>Resume “Name”</b>.</li>
-  <li>To export, select <b>Show and export activity…</b>, set the filters, then select <b>Export…</b>. In the Save dialog, choose the format (CSV, Excel or PDF timesheet), and tick <b>Include notes</b> to add the notes.</li>
-  <li>After an export, the app can mark the exported sessions as invoiced. Use the filter <b>Not invoiced</b> to find time that you did not bill yet.</li>
-  <li>Shortcut: turn on <b>Settings ▸ Start/stop shortcut ⌃⌥⌘T</b>.</li>
-  <li>Links for the Shortcuts app: <code>clienttimer://start</code>, <code>clienttimer://start?customer=Name</code>, <code>clienttimer://stop</code>, <code>clienttimer://toggle</code>.</li>
+  <li>When you stop the timer, the app asks what you worked on. The note is optional (500 characters at most). If you stopped by mistake, click <b>Resume timer</b> or press Esc.</li>
+  <li>To export, select <b>Show and export activity…</b>, set the filters, then click <b>Export…</b>. Choose CSV, Excel or PDF timesheet in the Save dialog.</li>
 </ul>
 
 <h2>Questions</h2>
-<p><b>How does rounding work?</b><br>
-Each client has a billing increment: 1, 15, 30 or 60 minutes. The app rounds each export row up to that increment. The row type (each session, daily total or client total) decides what is rounded.</p>
-<p><b>Where is my data?</b><br>
-In <code>~/Library/Application Support/ClientTimer/</code> on your Mac (or in the app container for the App Store version). The app does not send data anywhere.</p>
-<p><b>I forgot to stop the timer. How do I correct it?</b><br>
-Open <b>Show and export activity…</b>, select <b>Each session</b>, then double-click the session to change its customer, start time, end time and note.</p>
-<p><b>I forgot to start the timer.</b><br>
-If the timer runs now, select <b>Change start time…</b> in the menu. For time in the past, open <b>Show and export activity…</b> and select <b>Add…</b>.</p>
-<p><b>How do I restore a backup?</b><br>
-Select <b>Settings ▸ Show backups in Finder…</b>. Quit the app, copy the backup that you want to <code>data.json</code> in the folder above, then open the app again.</p>
-<p><b>Launch at login does not work.</b><br>
-Move the app to the Applications folder, then turn on the setting again.</p>
+<details><summary>How does rounding work?</summary>
+<p>Each client has a billing increment: 1, 15, 30 or 60 minutes. The app rounds each export row up to that increment. The row type (each session, daily total or client total) decides what is rounded. See <a href="guide.html#rounding">Rounding</a>.</p></details>
+<details><summary>Where is my data?</summary>
+<p>In one file on your Mac, in <code>~/Library/Containers/io.github.phcz.ClientTimer/Data/Library/Application Support/ClientTimer/</code>. The app does not send data anywhere.</p></details>
+<details><summary>I forgot to stop the timer. How do I correct it?</summary>
+<p>Open <b>Show and export activity…</b>, select <b>Each session</b>, then double-click the session to change its customer, start time, end time and note.</p></details>
+<details><summary>I forgot to start the timer.</summary>
+<p>If the timer runs now, select <b>Change start time…</b> in the menu. For time in the past, open <b>Show and export activity…</b> and click <b>Add…</b>.</p></details>
+<details><summary>Why does the app ask about idle time?</summary>
+<p>The Mac was asleep, or you did not use the keyboard or the mouse for some time, while the timer ran. Click <b>Discard idle time</b> to remove that time from the session. You can change the wait time in <b>Settings ▸ Ask about away time after</b>.</p></details>
+<details><summary>How do I restore a backup?</summary>
+<p>Select <b>Settings ▸ Show backups in Finder…</b>. Quit the app, copy the backup that you want over <code>data.json</code> in the folder above, then open the app again.</p></details>
+<details><summary>I cannot see the menu bar item.</summary>
+<p>The menu bar may be full, or a menu bar tool may hide the item. Quit some menu bar apps, or check <b>System Settings ▸ Menu Bar</b>.</p></details>
+<details><summary>Launch at login does not work.</summary>
+<p>Make sure the app is in the Applications folder, then turn the setting off and on again.</p></details>
+</main>
+
+<footer>
+  <nav><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>Client Timer is free and does not collect any data.<br>If it saves you time, you can support it:</p>
+  <p><a class="coffee" href="https://buymeacoffee.com/phcz" rel="noopener">Buy me a coffee</a></p>
+</footer>
 </body></html>

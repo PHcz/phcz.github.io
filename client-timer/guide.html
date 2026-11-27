@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Timer – User guide</title>
+<meta name="description" content="How to use Client Timer: the timer, customers, notes, activity, rounding, export to CSV, Excel and PDF, reminders and settings.">
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="index.html"><img src="img/icon.png" alt="">Client Timer</a>
+  <nav><a href="guide.html" aria-current="page">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+
+<div class="wrap guide">
+<aside class="toc">
+  <p>User guide</p>
+  <ol>
+    <li><a href="#start">Get started</a></li>
+    <li><a href="#timer">Start and stop</a></li>
+    <li><a href="#customers">Customers</a></li>
+    <li><a href="#fix">Correct your time</a></li>
+    <li><a href="#away">Away time and sleep</a></li>
+    <li><a href="#activity">Activity</a></li>
+    <li><a href="#rounding">Rounding</a></li>
+    <li><a href="#export">Export</a></li>
+    <li><a href="#settings">Settings</a></li>
+    <li><a href="#automation">Shortcut and links</a></li>
+    <li><a href="#quit">Quit and restart</a></li>
+    <li><a href="#data">Your data</a></li>
+  </ol>
+</aside>
+
+<main class="content">
+
+<section id="start">
+<h1>User guide</h1>
+<p class="lead">Client Timer lives in the menu bar. It has no Dock icon and no main window. Everything starts from the menu bar item.</p>
+
+<h2>Get started</h2>
+<p>After you open the app, its item shows in the menu bar, near the clock.</p>
+<div class="pair">
+  <figure class="tiny"><img src="img/item-off.png" alt="Menu bar item with a play icon, the customer name and 0:00"><figcaption>Timer off</figcaption></figure>
+  <figure class="tiny"><img src="img/item-running.png" alt="Menu bar item with a stop icon, a blue dot, the customer name and 0:57"><figcaption>Timer on</figcaption></figure>
+</div>
+<ul>
+  <li>When the timer is off, the item shows a play icon, the customer name and <code>0:00</code>.</li>
+  <li>When the timer runs, the item shows a stop icon, the colour of the customer, the name and the time in hours and minutes. The time changes at the start of each minute.</li>
+  <li>Names longer than 14 characters end with “…”.</li>
+</ul>
+<table>
+  <tr><th>Action</th><th>Result</th></tr>
+  <tr><td>Click the item</td><td>Opens the menu.</td></tr>
+  <tr><td>Option-click, Control-click or right-click</td><td>Starts or stops the timer at once.</td></tr>
+  <tr><td><kbd>⌃⌥⌘T</kbd> (turn it on in Settings)</td><td>Starts or stops the timer from any app.</td></tr>
+</table>
+<p>First, add a customer: select <b>New customer…</b> in the menu. See <a href="#customers">Customers</a>.</p>
+</section>
+
+<section id="timer">
+<h2>Start and stop the timer</h2>
+<p>Select a customer in <b>Customer ▸</b>, then select <b>Start timer</b>. While the timer runs, the first line of the menu shows the customer, the time of this session and the total for today.</p>
+<figure><img src="img/menu-main.jpg" alt="The menu while the timer runs" width="409"><figcaption>The menu while the timer runs</figcaption></figure>
+
+<h3>Add a note when you stop</h3>
+<p>When you stop the timer, the app asks <b>What did you work on?</b> Type a short note (500 characters at most) and click <b>Save</b>, or click <b>Skip</b>. The note shows in the Activity window and, if you want, in your exports.</p>
+<figure class="small"><img src="img/note.png" alt="The note window with Save, Skip and Resume timer" width="522"><figcaption>The note window after a stop</figcaption></figure>
+
+<h3>Stopped by mistake?</h3>
+<p>Click <b>Resume timer</b> in the note window, or press <kbd>Esc</kbd>. The session continues from its original start time, as if you did not stop it. For 30 minutes after a stop, the menu also shows <b>Resume “Name”</b>, which does the same.</p>
+<figure><img src="img/menu-resume.jpg" alt="The menu after a stop, with Resume Northwind Studio" width="337"><figcaption>Resume shows for 30 minutes after a stop</figcaption></figure>
+
+<p>If you select a different customer while the timer runs, the app saves the current session (it asks for a note first) and starts a new session for the new customer.</p>
+<p><b>Discard current session…</b> deletes the running session after a confirmation. Use it when you started the timer by mistake.</p>
+</section>
+
+<section id="customers">
+<h2>Customers</h2>
+<p>Each customer has a name, a colour, a billing increment and an optional hourly rate. Use <b>New customer…</b> to add one, and <b>Edit customer…</b> to change the selected one.</p>
+<figure class="small"><img src="img/customer-edit.png" alt="The customer editor with name, colour, billing increment and hourly rate" width="465"><figcaption>The customer editor</figcaption></figure>
+<table>
+  <tr><th>Field</th><th>Rules</th></tr>
+  <tr><td>Name</td><td>Must be different from the names of your other active customers. Case is ignored.</td></tr>
+  <tr><td>Colour</td><td>Opens the standard macOS colour picker next to the editor. A colour that is too similar to the colour of another customer is not allowed, so each customer stays easy to see. A new customer gets a free colour.</td></tr>
+  <tr><td>Billing increment</td><td>1, 15, 30 or 60 minutes. The app rounds billed time up to this step. A new customer gets the default from Settings.</td></tr>
+  <tr><td>Hourly rate</td><td>Optional, for example <code>85</code> or <code>72.50</code>, with a currency such as EUR, USD or GBP. With a rate, the Activity window and the exports show the amount.</td></tr>
+</table>
+
+<h3>Select a customer</h3>
+<p>Open <b>Customer ▸</b>. A checkmark shows the selected customer. The dot shows its colour.</p>
+<figure><img src="img/menu-customer.jpg" alt="The Customer submenu with four customers" width="612"></figure>
+
+<h3>Archive and restore</h3>
+<p>To archive a customer, open <b>Customer ▸</b> and hold the <kbd>Option</kbd> key. Each row changes to <b>Archive “Name”…</b>. Archived customers leave the list, but their sessions stay and show in exports. You cannot archive the customer of a running timer.</p>
+<figure><img src="img/menu-customer-option.jpg" alt="The Customer submenu with Option held, showing Archive items" width="800"><figcaption>Hold Option to archive</figcaption></figure>
+<p>To restore a customer, select it in <b>Customer ▸ Archived ▸</b>.</p>
+<figure><img src="img/menu-archived.jpg" alt="The Archived submenu with one archived customer" width="616"></figure>
+</section>
+
+<section id="fix">
+<h2>Correct your time</h2>
+<h3>You started work before the timer</h3>
+<p>While the timer runs, select <b>Change start time…</b> and set the real start time. The new time cannot be in the future.</p>
+<figure class="small"><img src="img/start-time.png" alt="The Change start time dialog" width="410"></figure>
+
+<h3>You forgot to stop the timer, or to start it</h3>
+<p>Open <b>Show and export activity…</b> and select <b>Each session</b>. Then:</p>
+<ul>
+  <li>To change a session, double-click it, or select it and click <b>Edit…</b>. You can change the customer, the start, the end and the note.</li>
+  <li>To add time that you did not record, click <b>Add…</b>.</li>
+  <li>To delete sessions, select one or more rows and click <b>Delete…</b>.</li>
+</ul>
+<figure class="small"><img src="img/session-edit.png" alt="The Edit session dialog with customer, start, end and note" width="551"><figcaption>Edit a session</figcaption></figure>
+</section>
+
+<section id="away">
+<h2>Away time and sleep</h2>
+<p>If the timer runs while you are not at the Mac, your hours are wrong. The app checks for this in two cases:</p>
+<ul>
+  <li>If the Mac sleeps for more than 5 minutes while the timer runs, the app asks about that time when the Mac wakes.</li>
+  <li>If you do not use the keyboard or the mouse for the away time in Settings (default 10 minutes), the app asks when you come back.</li>
+</ul>
+<figure class="small"><img src="img/idle.png" alt="The question Your Mac was inactive, with Keep idle time and Discard idle time" width="386"></figure>
+<p><b>Keep idle time</b> keeps the session as it is. <b>Discard idle time</b> ends the session at the time when you left, then starts a new session now.</p>
+<p class="muted">The app reads only the number of seconds since the last keyboard or mouse input. It does not record what you type.</p>
+</section>
+
+<section id="activity">
+<h2>Activity</h2>
+<p>Select <b>Show and export activity…</b> to see your time. The filters at the top decide which rows show. The export uses the same rows.</p>
+<figure class="shot"><img src="img/activity-week.png" alt="The Activity window with the sessions of this week" width="800"><figcaption>This week, one row for each session</figcaption></figure>
+<table>
+  <tr><th>Control</th><th>Options</th></tr>
+  <tr><td>Period</td><td>Today, This week, This month, Last month, All, or Custom with From and To dates. The week starts on Monday.</td></tr>
+  <tr><td>Customers</td><td>All customers, or several customers with checkmarks. Archived customers are in the list too.</td></tr>
+  <tr><td>Rows</td><td>Each session, Daily total or Customer total. The window remembers your choice.</td></tr>
+  <tr><td>Invoiced</td><td>All sessions, Not invoiced or Invoiced.</td></tr>
+</table>
+<p>The line at the bottom shows the billed hours, the amount for each currency and the number of rows. Amounts in different currencies are never added together.</p>
+
+<h3>Daily and customer totals</h3>
+<p>Select <b>Daily total</b> for one row for each customer and day, or <b>Customer total</b> for one row for each customer in the period. Totals join the notes of their sessions.</p>
+<figure class="shot"><img src="img/activity-customers.png" alt="The Activity window with one total row for each customer this month" width="800"><figcaption>This month, one row for each customer</figcaption></figure>
+
+<h3>A custom date range</h3>
+<p>Select <b>Custom</b>, then set <b>From</b> and <b>To</b>. Both days are included.</p>
+<figure class="shot"><img src="img/activity-custom.png" alt="The Activity window with a custom range, two customers and daily totals" width="800"><figcaption>Custom range, two customers, daily totals</figcaption></figure>
+
+<h3>Invoiced</h3>
+<p>Select rows and click <b>Mark invoiced</b> to mark their sessions as invoiced (click again to undo it). The Invoiced column shows ✓, or “Partly” when only some sessions of a total are invoiced. Use the filter <b>Not invoiced</b> to find time that you did not bill yet.</p>
+</section>
+
+<section id="rounding">
+<h2>Rounding</h2>
+<p>The app rounds each row up to the billing increment of its customer. So the row type decides what is rounded.</p>
+<p>Example: two sessions of 5 minutes on one day, with a 15-minute increment.</p>
+<table>
+  <tr><th>Rows</th><th>Billed hours</th></tr>
+  <tr><td>Each session</td><td>0.25 + 0.25 = 0.50</td></tr>
+  <tr><td>Daily total</td><td>0.25</td></tr>
+  <tr><td>Customer total</td><td>0.25</td></tr>
+</table>
+<ul>
+  <li>61 minutes with a 15-minute increment gives 1.25 hours.</li>
+  <li>A session that continues past midnight counts on its start day.</li>
+  <li>A running session counts up to now.</li>
+  <li>Amount = billed hours × hourly rate, rounded to two decimals.</li>
+</ul>
+</section>
+
+<section id="export">
+<h2>Export</h2>
+<p>In the Activity window, set the filters, then click <b>Export…</b>. In the Save dialog, choose the <b>Format</b>: CSV, Excel (.xlsx) or PDF timesheet. The app remembers your choice. Tick <b>Include notes</b> to add the notes as the last column. This checkbox and Settings ▸ Notes in export are the same setting.</p>
+<figure class="small"><img src="img/export-save.png" alt="The Save dialog with Format and Include notes" width="482"></figure>
+
+<h3>File name</h3>
+<p>The app suggests a name with the period, the customers and the date of the export:</p>
+<p><code>ClientTimer-2026-11-01-to-2026-11-27-acme-ltd|northwind-studio-2026-11-27.pdf</code></p>
+<ul>
+  <li>With all customers, the name has <code>all-customers</code>.</li>
+  <li>Several customers are joined with <code>|</code>. If the names are very long, the name shows the number, for example <code>12-customers</code>.</li>
+</ul>
+
+<h3>Formats</h3>
+<table>
+  <tr><th>Format</th><th>Use it for</th></tr>
+  <tr><td>CSV</td><td>Import into invoicing or accounting software. Numbers use a dot and two decimals.</td></tr>
+  <tr><td>Excel (.xlsx)</td><td>Your own calculations. Dates, times and numbers are real values, the header row stays at the top, and a Total row adds up the hours.</td></tr>
+  <tr><td>PDF timesheet</td><td>Send to a client together with your invoice. A4 pages with the period, the filters, the table, the totals for each currency and page numbers.</td></tr>
+</table>
+<div class="pair">
+  <figure class="paper"><img src="img/pdf.jpg" alt="A PDF timesheet with daily totals for two customers" width="634"><figcaption>PDF timesheet</figcaption></figure>
+  <figure class="paper"><img src="img/excel.jpg" alt="The same export opened as an Excel sheet" width="679"><figcaption>Excel</figcaption></figure>
+</div>
+
+<h3>Mark the export as invoiced</h3>
+<p>After an export, the app offers to mark the exported sessions as invoiced, so that you do not bill the same time twice.</p>
+<figure class="small"><img src="img/export-invoiced.png" alt="The question Mark the exported sessions as invoiced?" width="410"></figure>
+</section>
+
+<section id="settings">
+<h2>Settings</h2>
+<p>All settings are in the <b>Settings ▸</b> submenu.</p>
+<figure><img src="img/menu-settings.jpg" alt="The Settings submenu" width="621"></figure>
+<table>
+  <tr><th>Setting</th><th>Options</th><th>Default</th></tr>
+  <tr><td>Launch at login</td><td>On, Off</td><td>Off</td></tr>
+  <tr><td>Ask for customer on start</td><td>On, Off. When on, Start timer always shows the customer list first.</td><td>Off</td></tr>
+  <tr><td>Default billing increment</td><td>1, 15, 30 or 60 minutes, for new customers</td><td>15 minutes</td></tr>
+  <tr><td>Default export rows</td><td>Each session, Daily total, Customer total</td><td>Each session</td></tr>
+  <tr><td>Default currency</td><td>EUR, USD, GBP, CHF, CZK, PLN, HUF, SEK, NOK, DKK, CAD, AUD, JPY</td><td>The currency of your region</td></tr>
+  <tr><td>Notes in export</td><td>On, Off</td><td>Off</td></tr>
+  <tr><td>Ask about away time after</td><td>Off, 5, 10, 15 or 30 minutes</td><td>10 minutes</td></tr>
+  <tr><td>Start/stop shortcut ⌃⌥⌘T</td><td>On, Off</td><td>Off</td></tr>
+</table>
+
+<h3>Reminders</h3>
+<p>Two optional reminders help you catch a timer that you forgot. Both are off by default. macOS asks for permission to show notifications the first time.</p>
+<ul>
+  <li>With <b>Timer runs longer than</b> set to 2, 4 or 8 hours, you get one notification for each session that runs longer.</li>
+  <li>With <b>No timer runs</b> on, you get a notification when you use the Mac during your working hours and no timer runs.</li>
+</ul>
+<figure><img src="img/menu-reminders.jpg" alt="The Reminders submenu" width="621"></figure>
+<p>Select <b>Working hours…</b> to set the days, the times and how long the app waits before a reminder.</p>
+<figure class="small"><img src="img/working-hours.png" alt="The Working hours dialog with days, From, To and Remind after" width="643"></figure>
+</section>
+
+<section id="automation">
+<h2>Shortcut and links</h2>
+<p>Turn on <b>Settings ▸ Start/stop shortcut ⌃⌥⌘T</b> to start or stop the timer from any app.</p>
+<p>The app also opens these links. Use them in the Shortcuts app (action “Open URLs”), in scripts or in Terminal:</p>
+<table>
+  <tr><th>Link</th><th>Result</th></tr>
+  <tr><td><code>clienttimer://start</code></td><td>Starts the timer for the selected customer.</td></tr>
+  <tr><td><code>clienttimer://start?customer=Acme%20Ltd</code></td><td>Starts the timer for this customer. If another customer runs, the app saves that session first.</td></tr>
+  <tr><td><code>clienttimer://stop</code></td><td>Stops the timer.</td></tr>
+  <tr><td><code>clienttimer://toggle</code></td><td>Starts or stops the timer.</td></tr>
+</table>
+</section>
+
+<section id="quit">
+<h2>Quit and restart</h2>
+<p>The app saves the start time of the running session, so the timer continues after a quit or a restart of the Mac. When you select <b>Quit…</b> while the timer runs, the app asks what to do.</p>
+<figure class="small"><img src="img/quit.png" alt="The quit question with Yes – stop timer, Yes – keep timer running and No" width="410"></figure>
+<p>“Keep timer running” is most useful with <b>Launch at login</b> on, so the app opens again when you log in.</p>
+</section>
+
+<section id="data">
+<h2>Your data</h2>
+<ul>
+  <li>All data is in one file on your Mac. The app has no account and does not connect to the internet.</li>
+  <li>Each day the app keeps a copy of the file, for the last 30 days. To see the copies, select <b>Settings ▸ Show backups in Finder…</b>.</li>
+  <li>To restore a backup, quit the app, copy the backup over <code>data.json</code>, then open the app again.</li>
+</ul>
+<p>More answers are on the <a href="support.html">Support</a> page. The <a href="privacy.html">Privacy policy</a> explains what the app stores.</p>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <nav><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>Client Timer is free and does not collect any data.<br>If it saves you time, you can support it:</p>
+  <p><a class="coffee" href="https://buymeacoffee.com/phcz" rel="noopener">Buy me a coffee</a></p>
+</footer>
+<script>
+// Marks the section that is now on screen in the list of contents. Sends nothing.
+const links = [...document.querySelectorAll('.toc a')];
+const sections = links.map(a => document.querySelector(a.getAttribute('href')));
+let clicked = -1;
+links.forEach((a, i) => a.addEventListener('click', () => { clicked = i; }));
+function mark() {
+  let current = 0;
+  sections.forEach((s, i) => { if (s.getBoundingClientRect().top < 140) current = i; });
+  // At the end of the page the last sections cannot scroll to the top: mark the one you clicked, else the last one.
+  const end = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+  if (end) current = clicked >= 0 && sections[clicked].getBoundingClientRect().top < window.innerHeight ? clicked : sections.length - 1;
+  links.forEach((a, i) => a.classList.toggle('active', i === current));
+}
+addEventListener('scroll', mark, { passive: true });
+addEventListener('resize', mark);
+mark();
+</script>
+</body></html>

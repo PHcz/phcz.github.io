@@ -1,20 +1,68 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Client Timer</title><link rel="stylesheet" href="style.css"></head>
+<title>Client Timer – menu bar time tracker for contractors</title>
+<meta name="description" content="A free, minimal macOS menu bar timer for contractors. Track time for each client, add notes, and export billed hours as CSV, Excel or a PDF timesheet.">
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css"></head>
 <body>
-<nav><a href="index.html">Client Timer</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-<h1>Client Timer</h1>
-<p class="muted">A free, minimal macOS menu bar timer for contractors.</p>
-<p>Client Timer records the time you spend on each client. At the end of the month, it exports your billed hours as CSV, rounded up to each client's billing increment.</p>
-<ul>
-  <li>It lives in the menu bar, has no Dock icon and uses little memory.</li>
-  <li>Each client has a colour, which shows in the menu bar while the timer runs.</li>
-  <li>The timer keeps running after a restart. After sleep, the app asks whether to keep the idle time.</li>
-  <li>When you stop the timer, you can write a short note about the work.</li>
-  <li>Set an hourly rate and a currency for a client, and the export shows the amount.</li>
-  <li>Export as CSV, Excel or a PDF timesheet, with one row per session, per day or per client, for any date range. Then mark the exported time as invoiced.</li>
-  <li>If you leave the Mac with the timer running, the app asks about that time when you come back. Optional reminders catch a timer you forgot to start or stop.</li>
-  <li>It needs no account and never connects to the internet. Your data stays on your Mac.</li>
-</ul>
-<p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+<header class="top"><div class="in">
+  <a class="brand" href="index.html"><img src="img/icon.png" alt="">Client Timer</a>
+  <nav><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <img class="icon" src="img/icon.png" alt="Client Timer icon">
+  <h1>Track client time<br>from the menu bar.</h1>
+  <p class="lead">Client Timer records the time you spend on each client. At the end of the month, it gives you billed hours, rounded up to the billing increment of each client, ready for your invoice.</p>
+  <div class="buttons">
+    <a class="btn" href="guide.html">Read the guide</a>
+    <a class="btn ghost" href="support.html">Support</a>
+  </div>
+  <p class="note">Free · macOS 13 or later</p>
+
+  <div class="stage">
+    <img class="menu" src="img/menu-main.jpg" alt="The Client Timer menu while the timer runs">
+    <img class="win" src="img/activity-week.png" alt="The Activity window with the sessions of this week, amounts and notes">
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="grid">
+    <div class="card"><h3>One click to start</h3><p>Click the menu bar item, or Option-click it to start and stop at once. The colour of the client shows while the timer runs.</p></div>
+    <div class="card"><h3>A note for each session</h3><p>When you stop, write what you did. Stopped by mistake? Resume, and the session continues.</p></div>
+    <div class="card"><h3>Rounded the way you bill</h3><p>Set 1, 15, 30 or 60 minutes for each client. Add an hourly rate and a currency to see the amount.</p></div>
+    <div class="card"><h3>CSV, Excel and PDF</h3><p>Export each session, daily totals or client totals for any period. Then mark the time as invoiced.</p></div>
+    <div class="card"><h3>Away time</h3><p>After sleep, or when you leave the Mac, the app asks if you want to keep that time.</p></div>
+    <div class="card"><h3>Your data stays on your Mac</h3><p>The app needs no account and does not connect to the internet. It keeps your data in one file on your Mac.</p></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Correct your time</h2>
+      <p>The timer keeps running after a restart. You can change the start time if you began work earlier, add a session you forgot, or correct one in the Activity window.</p>
+      <p>Optional reminders tell you when a timer runs too long, or when no timer runs during your working hours.</p>
+      <p><a href="guide.html#fix">How to correct your time →</a></p>
+    </div>
+    <figure class="small"><img src="img/note.png" alt="The note window after a stop, with Save, Skip and Resume timer" width="522"></figure>
+  </div>
+</section>
+
+<section class="wrap split" style="padding: 56px 24px;">
+  <figure class="paper"><img src="img/pdf.jpg" alt="A PDF timesheet with daily totals" width="634"></figure>
+  <div>
+    <h2>Timesheets for your clients</h2>
+    <p>Send a PDF timesheet with your invoice, open the hours in Excel, or import a CSV file into your accounting software.</p>
+    <p>The file name shows the period and the clients, so you find the right file later.</p>
+    <p><a href="guide.html#export">How export works →</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <nav><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>Client Timer is free and does not collect any data.<br>If it saves you time, you can support it:</p>
+  <p><a class="coffee" href="https://buymeacoffee.com/phcz" rel="noopener">Buy me a coffee</a></p>
+</footer>
 </body></html>
