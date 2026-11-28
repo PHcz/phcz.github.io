@@ -149,3 +149,19 @@ footer p { margin: 6px 0; }
   background: #ffdd00; color: #000; font-weight: 600;
 }
 .coffee:hover { text-decoration: none; filter: brightness(.95); }
+
+/* Other apps */
+.more { padding: 8px 24px 64px; }
+.more h2 { margin-top: 0; }
+.product {
+  display: flex; align-items: center; gap: 18px; max-width: 720px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px;
+  box-shadow: var(--shadow); color: var(--text);
+}
+.product:hover { text-decoration: none; border-color: var(--accent); }
+.product img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.product span { font-size: 15px; color: var(--muted); line-height: 1.5; }
+.product b { color: var(--text); font-size: 17px; }
+.product .go { margin-left: auto; color: var(--link); white-space: nowrap; }
+@media (max-width: 560px) { .product { flex-wrap: wrap; } .product .go { margin-left: 82px; } }
+footer .more-from { margin-top: 14px; }
