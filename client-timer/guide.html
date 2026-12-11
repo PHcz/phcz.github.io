@@ -35,6 +35,14 @@
 <p class="lead">Client Timer lives in the menu bar. It has no Dock icon and no main window. Everything starts from the menu bar item.</p>
 
 <h2>Get started</h2>
+<h3>Install</h3>
+<ol>
+  <li>On the <a href="index.html">home page</a>, click <b>Download for Mac</b>.</li>
+  <li>Open the zip file in your Downloads folder, then move <b>Client Timer</b> to the Applications folder.</li>
+  <li>Open Client Timer. The first time, macOS asks if you want to open an app from the internet. Click <b>Open</b>.</li>
+</ol>
+<p>Apple checked this download for malware (notarization). Soon the app will also be in the Mac App Store.</p>
+<h3>The menu bar item</h3>
 <p>After you open the app, its item shows in the menu bar, near the clock.</p>
 <div class="pair">
   <figure class="tiny"><img src="img/item-off.png" alt="Menu bar item with a play icon, the customer name and 0:00"><figcaption>Timer off</figcaption></figure>
@@ -61,19 +69,15 @@
 
 <h3>Add a note when you stop</h3>
 <p>When you stop the timer, the app asks <b>What did you work on?</b> Type a short note (500 characters at most) and click <b>Save</b>, or click <b>Skip</b>. The note shows in the Activity window and, if you want, in your exports.</p>
-<!-- 1.1.0
 <p>In any note field, <kbd>Enter</kbd> saves and <kbd>Shift</kbd>+<kbd>Enter</kbd> starts a new line. In the window that opens before a start, <kbd>Enter</kbd> starts the timer.</p>
-1.1.0 -->
 <figure class="small"><img src="img/note.png" alt="The note window with Save, Skip and Resume timer" width="522"><figcaption>The note window after a stop</figcaption></figure>
 
-<!-- 1.1.0
 <h3>Write the note before you start</h3>
 <p>If you prefer to say what you will do before you start, turn on <b>Settings ▸ Ask for note on start</b>. Then <b>Start timer</b>, Option-click, right-click and <kbd>⌃⌥⌘T</kbd> first ask <b>What will you work on?</b> Click <b>Start timer</b> to start, or <b>Cancel</b> to not start the timer. The note is optional.</p>
 <figure class="small"><img src="img/start-note.png" alt="The window What will you work on? with a note field, Cancel and Start timer" width="420"></figure>
 <p>When the app must also ask for the customer, one window holds both: a <b>Customer</b> menu (with <b>New customer…</b> at the end) and the note.</p>
 <figure class="small"><img src="img/start-combined.png" alt="The same window with a Customer menu above the note field" width="420"></figure>
 <p>When you stop the timer, the note window shows this note, and you can change it. Links from the Shortcuts app start the timer without this window.</p>
-1.1.0 -->
 
 <h3>Stopped by mistake?</h3>
 <p>Click <b>Resume timer</b> in the note window, or press <kbd>Esc</kbd>. The session continues from its original start time, as if you did not stop it. For 30 minutes after a stop, the menu also shows <b>Resume “Name”</b>, which does the same.</p>
@@ -180,16 +184,12 @@
 <section id="export">
 <h2>Export</h2>
 <p>In the Activity window, set the filters, then click <b>Export…</b>. In the Save dialogue, choose the <b>Format</b>: CSV, Excel (.xlsx) or PDF timesheet. The app remembers your choice. Tick <b>Include notes</b> to add the notes as the last column. This tick box and Settings ▸ Notes in export are the same setting.</p>
-<!-- 1.1.0
 <p>If a note has more than one line, Excel and the PDF keep the lines in <b>Each session</b> rows. CSV files and totals put the note on one line.</p>
-1.1.0 -->
 <figure class="small"><img src="img/export-save.png" alt="The Save dialogue with Format and Include notes" width="482"></figure>
 
 <h3>File name</h3>
 <p>The app suggests a name with the period, the customers and the date of the export:</p>
-<!-- 1.1.0
 <p>File names always use the date format yyyy-mm-dd, whatever you choose in Settings ▸ Date format. A file name cannot contain “/”.</p>
-1.1.0 -->
 <p><code>ClientTimer-2026-11-01-to-2026-11-27-acme-ltd|northwind-studio-2026-11-27.pdf</code></p>
 <ul>
   <li>With all customers, the name has <code>all-customers</code>.</li>
@@ -221,15 +221,11 @@
   <tr><th>Setting</th><th>Options</th><th>Default</th></tr>
   <tr><td>Launch at login</td><td>On, Off</td><td>Off</td></tr>
   <tr><td>Ask for customer on start</td><td>On, Off. When on, Start timer always shows the customer list first.</td><td>Off</td></tr>
-<!-- 1.1.0
   <tr><td>Ask for note on start</td><td>On, Off. When on, a manual start first asks for the note.</td><td>Off</td></tr>
-1.1.0 -->
   <tr><td>Default billing increment</td><td>1, 15, 30 or 60 minutes, for new customers</td><td>15 minutes</td></tr>
   <tr><td>Default export rows</td><td>Each session, Daily total, Customer total</td><td>Each session</td></tr>
   <tr><td>Default currency</td><td>EUR, USD, GBP, CHF, CZK, PLN, HUF, SEK, NOK, DKK, CAD, AUD, JPY</td><td>The currency of your region</td></tr>
-<!-- 1.1.0
   <tr><td>Date format</td><td>System, dd/mm/yyyy, mm/dd/yyyy, yyyy-mm-dd. The Activity window, the date fields and the exports use it.</td><td>System (the date format of your Mac)</td></tr>
-1.1.0 -->
   <tr><td>Notes in export</td><td>On, Off</td><td>Off</td></tr>
   <tr><td>Ask about away time after</td><td>Off, 5, 10, 15 or 30 minutes</td><td>10 minutes</td></tr>
   <tr><td>Start/stop shortcut ⌃⌥⌘T</td><td>On, Off</td><td>Off</td></tr>
